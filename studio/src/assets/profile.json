@@ -1,0 +1,38 @@
+{
+  "modelId": "quill-lab",
+  "adapterVersion": "quill-run-1",
+  "approvalId": null,
+  "validUntil": null,
+  "visaBackend": "@ivi",
+  "resources": {
+    "vna": {
+      "adapter": "keysight-pna", "address": null,
+      "transcriptHash": null
+    },
+    "pump": {
+      "adapter": "keysight-psg", "address": null,
+      "transcriptHash": null
+    },
+    "switch": {
+      "adapter": "manual", "address": null, "transcriptHash": null
+    }
+  },
+  "idnPatterns": { "vna": "", "pump": "", "switch": "" },
+  "receiverKind": "reflection",
+  "correctedData": false,
+  "routeMap": {},
+  "receiverMap": {},
+  "calibrations": [],
+  "pathLoss": { "probe": [], "pump": [] },
+  "allowedConditions": {},
+  "limits": {
+    "maxProbe_dBm": -110, "maxPump_dBm": -90,
+    "maxGenerator_dBm": 0, "maxOutput_dBm": -60,
+    "maxTemperature_K": 0.05, "telemetryMaxAge_s": 30,
+    "maxField_T": 0, "fieldTolerance_T": 0.001,
+    "maxBytes": 1073741824
+  },
+  "timeouts": { "io_ms": 10000 },
+  "telemetryFile": null,
+  "interlockSource": null
+}

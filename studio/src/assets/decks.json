@@ -1,0 +1,20 @@
+{
+  "P": {
+    "name": "P optical", "grid_nm": 100, "line_nm": 2000,
+    "space_nm": 2000, "placement_nm": 1000, "check_nm": 1000,
+    "vernier_nm": 500, "diagonals": false,
+    "use": "Bulk film etch", "status": "provisional"
+  },
+  "E": {
+    "name": "E fine", "grid_nm": 5, "line_nm": 100,
+    "space_nm": 100, "placement_nm": 150, "check_nm": 500,
+    "vernier_nm": 100, "diagonals": true,
+    "use": "E-beam patch and fine pinning", "status": "provisional"
+  },
+  "L": {
+    "name": "L direct", "grid_nm": 250, "line_nm": 2000,
+    "space_nm": 2000, "placement_nm": 1500, "check_nm": 1500,
+    "vernier_nm": 500, "diagonals": true,
+    "use": "Large contacts only", "status": "provisional"
+  }
+}

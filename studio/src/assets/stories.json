@@ -1,0 +1,82 @@
+[
+ {
+  "id": "diode",
+  "title": "Dr. Yang's 2025 DC Diode at 5 GHz (Watch Why It Dies)",
+  "short": "DC Diode at 5 GHz",
+  "point": "A contact that is fine at 10 Hz can swallow a 5 GHz wave.  Fix the substrate, then the contact.",
+  "caution": "The 50 ohm contact and the lossy silicon are an illustrative what-if.  Yang et al. did not measure a microwave Qi or a GHz contact resistance.",
+  "published": [
+   ["Junction", "NbSe2 / NiI2 / NbSe2 under hBN, 4 monolayers of NiI2", "Y", 2],
+   ["Bottom contacts", "Ti/Au, 10/40 nm, on SiO2/Si", "Y", 6],
+   ["Assembly", "PPC/PDMS pickup in Ar, H2O and O2 each below 1 ppm", "Y", 6],
+   ["Two-point contact resistance", "Below 100 ohms between pins", "Y", 6],
+   ["Transport", "Lock-in below 10 Hz", "Y", 6],
+   ["GHz contact measurement", "Not reported", "Y", 6]
+  ],
+  "copies": ["layers"]
+ },
+ {
+  "id": "chip1",
+  "title": "QuILL Chip #1: NbSe2/NiI2 5.5 GHz Mother Chip",
+  "short": "QuILL Chip #1",
+  "point": "The working chip.  Two reflection launches, one spectator and a four-wire DC coupon.",
+  "caution": "Every device number here is a chosen scenario until the coupon is measured.",
+  "published": [
+   ["Junction stack", "Top NbSe2 / 4 ML NiI2 / bottom NbSe2 under hBN", "Y", 2],
+   ["Series loss of a bridged NbSe2 contact", "r <= 192 uohm, an upper bound", "A", 4],
+   ["Low-power Qi behind that bound", "260000", "A", 4],
+   ["Hosting window", "200 um by 200 um", "Z", 5]
+  ],
+  "copies": ["layers", "contact bound"]
+ },
+ {
+  "id": "mit",
+  "title": "MIT Zaman 2025 NbSe2 Kinetic-Inductance Witness Chip",
+  "short": "MIT Witness Chip",
+  "point": "A flake strip ends the line, with no junction.  Its inductance pulls the device below the bare spectator.  The stronger device coupler pulls it too, and the fit takes that out.",
+  "caution": "The paper reads a hanger in transmission (S21) against a separate aluminum-terminated control.  The editable variant is a one-port reflection design.",
+  "published": [
+   ["Device", "D6, 3.9 um by 8.6 um, at 10 mK", "Z", 12],
+   ["Device and control", "4.79 GHz and 5.34 GHz", "Z", 12],
+   ["Terminal kinetic inductance", "0.274 nH, 0.124 nH/square", "Z", 12],
+   ["Internal quality factor", "28000", "Z", 12],
+   ["Kerr", "-1.7 Hz per photon", "Z", 12],
+   ["Film", "250 nm Al on high-resistivity Si", "Z", 5],
+   ["Readout", "S21 of a hanger resonator", "Z", 14]
+  ],
+  "copies": ["strip inductance", "aluminum film", "control target"]
+ },
+ {
+  "id": "grenoble",
+  "title": "Grenoble Butseraen 2022 Gate-Tunable Graphene JPA",
+  "short": "Grenoble Graphene JPA",
+  "point": "A gate voltage moves the resonance.  This design waits for your measured Ic(Vg) table.",
+  "caution": "The published amplifier is a microstrip.  The editable variant is our CPW and is not a reconstruction of that chip.",
+  "published": [
+   ["Resonance", "5.849 GHz", "B", 3],
+   ["External energy damping", "22.0 MHz", "B", 3],
+   ["Internal energy damping", "1.90 MHz", "B", 3],
+   ["Kerr", "-135 kHz", "B", 3],
+   ["Nonlinear damping", "22 kHz", "B", 3],
+   ["Gain", "Up to 22 dB", "B", 3],
+   ["Gain-bandwidth product", "33 MHz", "B", 3],
+   ["1 dB compression", "-123 +/- 3 dBm, a separate experiment", "B", 4],
+   ["Gate point", "15 V", "B", 4]
+  ],
+  "copies": ["frequency target", "side gate"]
+ },
+ {
+  "id": "field",
+  "title": "6 T High-Field NbTiN Vortex-Pinned JPA",
+  "short": "6 T NbTiN Study",
+  "point": "Six tesla along the film still leaves 1.047 mT through it at 0.01 degrees of tilt.",
+  "caution": "The published result is a resonator in field.  Pinning, junction, bridge and package are unqualified here.",
+  "published": [
+   ["Film", "22 nm NbTiN", "KK", 5],
+   ["Holes of the 6 T device", "300 nm diameter, 1.2 per um^2, hexagonal", "KK", 5],
+   ["Hole-density sweep", "100 nm diameter, a different experiment", "KK", 4],
+   ["Parallel field reached", "6 T, resonators without a junction", "KK", 5]
+  ],
+  "copies": ["film thickness", "hole size and density"]
+ }
+]

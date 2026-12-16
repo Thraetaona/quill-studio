@@ -1,0 +1,23 @@
+{
+  "name": "quill-2d-quantum-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "kernel": "node layout.mjs && asc assembly/index.ts --config asconfig.json",
+    "check": "tsc --noEmit",
+    "dev": "npm run kernel && vite",
+    "test": "npm run kernel && vitest run",
+    "build": "npm run kernel && npm run check && node build.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.4"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "assemblyscript": "0.28.21",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}

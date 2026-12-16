@@ -1,0 +1,10 @@
+{
+  "options": {
+    "runtime": "stub",
+    "initialMemory": 512,
+    "maximumMemory": 512,
+    "optimizeLevel": 3,
+    "shrinkLevel": 0,
+    "outFile": "kernel.wasm"
+  }
+}

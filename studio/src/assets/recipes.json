@@ -1,0 +1,175 @@
+[
+ {
+  "id": "01", "verb": "Receive", "title": "Receive the wafer",
+  "chain": "all", "needs": [], "view": "wafer", "timer_s": null,
+  "timerNote": "",
+  "log": [
+   ["Wafer grade and lot", ""], ["Resistivity", "ohm cm"],
+   ["Wafer thickness", "um"], ["Film lot", ""],
+   ["Film thickness", "nm"], ["Film Tc", "K"],
+   ["Sheet resistance", "ohm/square"]
+  ],
+  "pass": "Every value is recorded and the film is superconducting at the planned temperature.",
+  "refs": [
+   ["Nb on high-resistivity Si with simulated couplers", "GO", 1],
+   ["Al 250 nm on high-resistivity Si", "Z", 5],
+   ["The DC diode used Ti/Au 10/40 nm on SiO2/Si, a different chip", "Y", 6]
+  ],
+  "unknown": []
+ },
+ {
+  "id": "02", "verb": "Pattern", "title": "Pattern the mother chip",
+  "chain": "all", "needs": ["01"], "view": "etched",
+  "timer_s": null, "timerNote": "",
+  "log": [
+   ["Mask SHA-256, first 12", ""], ["Resist and dose", ""],
+   ["Etch recipe id", ""], ["Center width", "um"],
+   ["Gap width", "um"]
+  ],
+  "pass": "The width and the gap are within the tool budget and no metal is left in a slot.",
+  "refs": [
+   ["Al 250 nm, optical pattern, Transene Al wet etch, 5 mm dice", "Z", 23],
+   ["200 nm Nb route", "A", 1],
+   ["NbTiN example, Ar/Cl2 40/25 sccm, 1 Pa, ICP 100 W, RF 125 W, about 3 nm/s", "H", 51]
+  ],
+  "unknown": ["Etch time for your film", "Resist erosion"]
+ },
+ {
+  "id": "03", "verb": "Inspect", "title": "Inspect and dice",
+  "chain": "all", "needs": ["02"], "view": "etched",
+  "timer_s": null, "timerNote": "",
+  "log": [
+   ["Open coupler gap", "yes/no"], ["Witness short", "ohm"],
+   ["Four-wire coupon", "ohm"], ["Dicing margin", "um"],
+   ["Overlay vernier", "nm"]
+  ],
+  "pass": "Marks are sharp, the coupler is open, the witness is shorted and the chip is clean after dicing.",
+  "refs": [["Control chips are diced and checked first", "Z", 23]],
+  "unknown": []
+ },
+ {
+  "id": "04", "verb": "Stack", "title": "Transfer the flakes",
+  "chain": "all", "needs": ["03"], "view": "stacked",
+  "timer_s": null, "timerNote": "",
+  "log": [
+   ["H2O maximum", "ppm"], ["O2 maximum", "ppm"],
+   ["Layer order", ""], ["Air exposure", "s"]
+  ],
+  "pass": "Both gas maxima stay under your limit and the order matches the design.",
+  "refs": [
+   ["hBN, top NbSe2, NiI2, lower NbSe2 by PPC/PDMS, H2O and O2 each below 1 ppm", "Y", 6],
+   ["Encapsulated NbSe2 below 0.1 ppm", "Z", 23]
+  ],
+  "unknown": ["The DC device saw no lithography after stacking"]
+ },
+ {
+  "id": "05", "verb": "Release", "title": "Control the stamp",
+  "chain": "all", "needs": ["04"], "view": "stacked",
+  "timer_s": null, "timerNote": "",
+  "log": [
+   ["Stage temperature at pickup", "C"],
+   ["Stage temperature at release", "C"], ["Polymer lot", ""],
+   ["Bubbles", "count"]
+  ],
+  "pass": "The stack covers the marked area and a bubble-free region reaches both tabs.",
+  "refs": [
+   ["Graphene example, PPC 3 g in 20 mL anisole, 3750 rpm, 90 C for 5 min", "BT", 89],
+   ["Graphene pickup at 38 to 43 C, release up to 140 C", "BT", 81]
+  ],
+  "unknown": ["The diode paper does not state these temperatures"]
+ },
+ {
+  "id": "06", "verb": "Open", "title": "Register and open the hBN",
+  "chain": "all", "needs": ["05"], "view": "opened",
+  "timer_s": null,
+  "timerNote": "Measured thickness over measured rate, plus the approved overetch",
+  "log": [
+   ["Check mark error", "nm"], ["hBN thickness", "nm"],
+   ["hBN etch rate", "nm/min"], ["Approved overetch", "nm"]
+  ],
+  "pass": "Both independent marks agree with the map and the opening stops on the flake.",
+  "refs": [
+   ["O2 45 sccm, 0.07 mbar, 10 W, 10 s, then CHF3/O2 20/2 sccm, 0.02 mbar, 15 W, 17 nm/min", "BT", 89],
+   ["Alternative CHF3/O2 40/4 sccm, 60 W, 60 mTorr, 0.30 to 0.33 nm/s", "IN", 149]
+  ],
+  "unknown": ["Selectivity to NbSe2 and NiI2"]
+ },
+ {
+  "id": "07", "verb": "Bridge", "title": "Mill, contact and bridge",
+  "chain": "antony", "needs": ["06"], "view": "bridged",
+  "timer_s": 45,
+  "timerNote": "Lower end of the published 45 to 60 s.  A reference, not a setting.",
+  "log": [
+   ["Edge coupon passed", "yes/no"], ["Mill time", "s"],
+   ["Mill angle and its zero", "deg"], ["Ti thickness", "nm"],
+   ["Al thickness", "nm"], ["Vacuum break", "yes/no"]
+  ],
+  "pass": "The coupon shows a superconducting contact and the barrier is intact.",
+  "refs": [
+   ["Rotating Ar+ 500 eV, 30 mA, 22.5 deg, about 9 nm/min, 45 to 60 s, then 3 nm Ti and 70 to 120 nm Al without a vacuum break", "A", 2]
+  ],
+  "unknown": ["NiI2 edge damage", "Critical field of the bridge"]
+ },
+ {
+  "id": "07Z", "verb": "Bridge", "title": "Open edges, mill and bridge",
+  "chain": "zaman", "needs": ["06"], "view": "bridged",
+  "timer_s": 105,
+  "timerNote": "Published for one setup.  A reference, not a setting.",
+  "log": [
+   ["Edge coupon passed", "yes/no"], ["First mill time", "s"],
+   ["Angled Al thickness", "nm"], ["Second mill time", "s"],
+   ["Bridge Al thickness", "nm"]
+  ],
+  "pass": "Both depositions are continuous over the flake edge.",
+  "refs": [
+   ["O2/Ar/CHF3 edge opening, 105 s mill, Al at 30 deg and 60 rpm", "Z", 24],
+   ["A second in-situ mill and a normal deposition for the bridge", "Z", 25]
+  ],
+  "unknown": ["Gas flows are not stated"]
+ },
+ {
+  "id": "07G", "verb": "Contact", "title": "Contact the graphene",
+  "chain": "graphene", "needs": ["06"], "view": "bridged",
+  "timer_s": null, "timerNote": "",
+  "log": [
+   ["Edge coupon passed", "yes/no"], ["Ti thickness", "nm"],
+   ["Al thickness", "nm"], ["Deposition angle", "deg"]
+  ],
+  "pass": "Lift-off is clean and the edge contact is ohmic on a coupon.",
+  "refs": [
+   ["Ti/Al 5/60 nm at 0.5/0.1 nm/s, 4 deg, then lift-off", "BT", 89]
+  ],
+  "unknown": ["These numbers do not apply to NiI2"]
+ },
+ {
+  "id": "08", "verb": "Verify", "title": "Verify the bridge",
+  "chain": "all", "needs": ["07"], "view": "bridged",
+  "timer_s": null, "timerNote": "",
+  "log": [
+   ["Overlay vernier", "nm"], ["Coupon resistance", "ohm"],
+   ["Isolation to ground", "ohm"], ["Gate leakage", "A"],
+   ["Micrograph file", ""]
+  ],
+  "pass": "The coupon is ohmic, the nets are isolated and the edge is covered.",
+  "refs": [
+   ["Two-point contact resistance alone says nothing about GHz loss", "Y", 6]
+  ],
+  "unknown": []
+ },
+ {
+  "id": "09", "verb": "Package", "title": "Bond and package",
+  "chain": "all", "needs": ["08"], "view": "bonded",
+  "timer_s": null, "timerNote": "",
+  "log": [
+   ["Signal loop length", "mm"], ["Signal wires", "count"],
+   ["Ground wires per side", "count"], ["Box id", ""]
+  ],
+  "pass": "Loops match the design table and the chip ground is tied on both sides.",
+  "refs": [
+   ["At least three wires per connection", "BT", 91],
+   ["V spread, mutual coupling and via pitch", "HU", 5],
+   ["Wire inductance scales with length", "W", 2]
+  ],
+  "unknown": ["Bond material in field"]
+ }
+]

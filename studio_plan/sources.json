@@ -1,0 +1,364 @@
+{
+  "Y": {
+    "path": "../quill_core_device_papers/pdfs/Yang2025_Field-resilient-supercurrent-diode-multiferroic-JJ_NatCommun-s41467-025-63698-3.pdf",
+    "pages": [
+      2,
+      6
+    ],
+    "locator": "4 ML NiI2 example and Methods.  SiO2/Si and Ti/Au (10/40 nm), PPC/PDMS, Ar below 1 ppm H2O and O2, below 100 ohms between pins, PPMS lock-in below 10 Hz.  No GHz contact measurement.",
+    "pageCount": 9,
+    "sha256": "76428bce0aeb9eafa28ccd3231d994c181f348295a6da260e5741a12b3c097be"
+  },
+  "Q": {
+    "path": "../quill_core_device_papers/pdfs/Qiu2023_Emergent-ferromagnetism-superconductivity-FeTeSe-vdW-JJ_NatCommun-s41467-023-42447-4.pdf",
+    "pages": [
+      2,
+      7
+    ],
+    "locator": "Fe(Te,Se) assembly and Methods.  Lock-in below 20 Hz.  Do not copy the Yang frequency into this record.",
+    "pageCount": 9,
+    "sha256": "eabd887501cc682978bc17c1b788ff47299daecd314f2a503bb5987f3feebe6d"
+  },
+  "Z": {
+    "path": "../quill_core_device_papers/pdfs/Zaman2025_Kinetic-Inductance-Few-Layer-NbSe-2-Two_arXiv-2511.08466.pdf",
+    "pages": [
+      4,
+      5,
+      6,
+      12,
+      14,
+      15,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "locator": "200 um square window, control versus witness, Table 1 D6, Figs. 2-3, fabrication, Table S1, fit, Eq. (12).  D6 table pair differs by 0.55 GHz.  The prose on p. 6 says 0.45 GHz.  Use the pair.",
+    "pageCount": 38,
+    "sha256": "974e5cea4b6249a5f7c1fe5b48ea65bbc8d7eb2d4357c5309d1133fa35721a1e"
+  },
+  "A": {
+    "path": "../neon_fab_vdw/pdfs/Antony2021_High-quality-quantum-microwave-devices-vdW-superconductors_arXiv-2107.09147.pdf",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "locator": "Nb and NbSe2 integration, Fig. 1 recipe, Figs. 3-4, Eqs. (1)-(2), upper bound on added series loss.",
+    "pageCount": 6,
+    "sha256": "9d568164cc02e40540af2d942b7ec087df9c24b662b92be79d68f1a40540cdfa"
+  },
+  "B": {
+    "path": "../quill_core_device_papers/pdfs/Butseraen2022_Gate-tunable-graphene-JPA_NatNanotechnol-s41565-022-01235-9.pdf",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "locator": "Microstrip gJPA.  Figs. 1-4, Fig. 2 rates and Kerr, separate compression experiment, Methods.",
+    "pageCount": 12,
+    "sha256": "3966c1113691548fbc28a52c5a4ea439299ac8239bfe7cd9f1e6a5ac2fbf4123"
+  },
+  "BS": {
+    "path": "../neon_fab_vdw/pdfs/Butseraen2022_Gate-tunable-graphene-JPA_NatNanotechnol-SI_41565_2022_1235_MOESM1_ESM.pdf",
+    "pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "locator": "Published supplement.  Fig. S1 fridge, Fig. S2 side gate, microstrip, chokes, voltage-node taps, bare response.",
+    "pageCount": 24,
+    "sha256": "6f9f89990954d047492493157a7d44400a8aebdcb59ef41d6974989a81c7ee95"
+  },
+  "BT": {
+    "path": "../grok_phd_theses/pdfs/Butseraen2022_PhDThesis_GrapheneJPA_Grenoble.pdf",
+    "pages": [
+      77,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      88,
+      89,
+      91
+    ],
+    "locator": "Marker fields, PPC stamp, Fig. 3.4 pickup and release, AFM, four local markers, Tables 3.1-3.3, packaging and measurement.",
+    "pageCount": 187,
+    "sha256": "ee2e5e19691c85467dfe45d491ec29a0555ec9f3dc67d6be2a3cdb98e2c98874"
+  },
+  "S": {
+    "path": "../quill_core_device_papers/pdfs/Sarkar2022_Quantum-noise-limited-microwave-amplification-using-graphene_arXiv-2204.02103.pdf",
+    "pages": [
+      1
+    ],
+    "locator": "Independent graphene amplifier.  Keep its gain and saturation separate.",
+    "pageCount": 26,
+    "sha256": "ecbb8c557cec608dfabb64deff5f35bd035025f6a46e1ca9a4fa4779f4dc5559"
+  },
+  "D": {
+    "path": "../quill_core_device_papers/pdfs/Dvir2021_Planar-graphene-NbSe2-JJ-parallel-magnetic-field_arXiv-2106.11662.pdf",
+    "pages": [
+      1
+    ],
+    "locator": "Parallel-field graphene/NbSe2 supercurrent.  No inference of amplifier performance.",
+    "pageCount": 20,
+    "sha256": "9abc43b6e5c5fde3420e0f2c96b64f17b35e6a83a0c2b07cc29735518f6a5306"
+  },
+  "GO": {
+    "path": "../astra_layout_packaging/pdfs/Goppl_CPW_0807.4094.pdf",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "locator": "Cross section and fingers, Fig. 1, Tables I-II, Eqs. (1)-(5), Norton loading of two ends.",
+    "pageCount": 8,
+    "sha256": "00bfed3e7e52f93e89182e81f0c9668e6df59ceba05f5e922aaf58620996dc89"
+  },
+  "SI": {
+    "path": "../textbooks/pdfs/Simons2001_Coplanar-Waveguide-Circuits-Components-and-Systems_Wiley.pdf",
+    "pages": [
+      34,
+      39,
+      40
+    ],
+    "locator": "Chapter 2, finite substrate, Fig. 2.5, Sec. 2.2.3 and Eqs. (2.33)-(2.38).",
+    "pageCount": 460,
+    "sha256": "92e58dab2e330e7bce15ac34c81f8181d39c50a68f5e3f27f6080c671fd295fb"
+  },
+  "GA": {
+    "path": "../astra_layout_packaging/pdfs/Gao_Thesis_2008.pdf",
+    "pages": [
+      68,
+      69,
+      70,
+      71
+    ],
+    "locator": "Chapter 3, Eqs. (3.37)-(3.44), Eq. (3.49) on printed p. 53, Tables 3.2-3.3.",
+    "pageCount": 197,
+    "sha256": "a1d8f7f4b7ec823890e9b425ab35c202ae6cf62ad2d4728ae088c9225e0b89a3"
+  },
+  "KO": {
+    "path": "../astra_layout_packaging/pdfs/Kopas_Mask_2204.07202.pdf",
+    "pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "locator": "Table 1, Figs. 1-2, mask geometry and simulations.  Their design omits dicing marks.",
+    "pageCount": 10,
+    "sha256": "d172cf7373c88f9da36cc1fb1b1e573038ac36351b7a29793e7ca363f696cc7b"
+  },
+  "H": {
+    "path": "../grok_phd_theses/pdfs/Haller2021_PhDThesis_MicrowaveJosephson.pdf",
+    "pages": [
+      50,
+      51,
+      55,
+      56
+    ],
+    "locator": "Film and etch, CPW termination and local markers, source and drain bonds.",
+    "pageCount": 158,
+    "sha256": "5a6389525a488820b48ca1a941b0c806c7f4dc160e60b8104f0a7e70253a7595"
+  },
+  "IN": {
+    "path": "../grok_phd_theses/pdfs/Indolese2020_PhDThesis_GrapheneJosephson.pdf",
+    "pages": [
+      149
+    ],
+    "locator": "Appendix A.2.1.  hBN reactive ion etch on that tool.",
+    "pageCount": 163,
+    "sha256": "093a40570046f5c5e85f0ba1db9b4199a7db5112cf10e16ed15e3aa30f324fc7"
+  },
+  "KK": {
+    "path": "../quill_core_device_papers/pdfs/Kroll2018_Magnetic-field-resilient-superconducting-coplanar-waveguide-resonators_arXiv-1809.03932.pdf",
+    "pages": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "locator": "Figs. 1-4, film, hole-density sweep and separate parallel-field device.  Resonators.",
+    "pageCount": 8,
+    "sha256": "f0b3454bdf34f0eb329cabd0a2bfbfe2ce30e4d1f0b7d8452838ca526d090205"
+  },
+  "KT": {
+    "path": "../grok_phd_theses/pdfs/Kroll2019_PhDThesis_MagneticFieldHybridcQED.pdf",
+    "pages": [
+      49
+    ],
+    "locator": "Alignment marker lithography.",
+    "pageCount": 152,
+    "sha256": "a54b1810813fc07a217bbe3d168715bc2f0e4c27feeaed8746da12755c35daab"
+  },
+  "BO": {
+    "path": "../astra_layout_packaging/pdfs/Bothner_Antidots_1101.3185.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "locator": "Antidot placement and vortex loss.  Fig. 1.",
+    "pageCount": 4,
+    "sha256": "0d97196e5c9036d0294d99a7d916a2429d544358d0bb42354af14c923b1d2a0a"
+  },
+  "W": {
+    "path": "../astra_layout_packaging/pdfs/Wenner_Wirebonds_1011.4982.pdf",
+    "pages": [
+      2,
+      6
+    ],
+    "locator": "Wirebond length scaling and chip mount.",
+    "pageCount": 13,
+    "sha256": "9b83215caf7cadc932bf4c85fcacf409df8b8c0604e07a0597bfb815ad2f7a97"
+  },
+  "HU": {
+    "path": "../astra_layout_packaging/pdfs/Huang_Package_2012.01438.pdf",
+    "pages": [
+      4,
+      5
+    ],
+    "locator": "Via-fence rule, mutual coupling and wirebond placement.",
+    "pageCount": 15,
+    "sha256": "e81265736ab243ab72eca1a6fac39ff0543bf342fab804573ad1fe83bb52ec6e"
+  },
+  "CH": {
+    "path": "../astra_layout_packaging/pdfs/Chen_Airbridges_1310.2325.pdf",
+    "pages": [
+      2
+    ],
+    "locator": "Airbridge fabrication and slotline control.",
+    "pageCount": 8,
+    "sha256": "0fb0d882ad00875da002fe2cdcfd53eb178359920342dedbbfd2578c45a42e0a"
+  },
+  "FR": {
+    "path": "../local_recovered/pdfs/FridmanGrynszpan2025_NbSe2_PearlLength_arXiv-2503.03815.pdf",
+    "pages": [
+      1,
+      3
+    ],
+    "locator": "Thin-film Pearl definition and measured thickness anomaly, Fig. 2.",
+    "pageCount": 23,
+    "sha256": "1eab32be1383cb1472dafeeb7a0d67079156189fec53e0e3c40dd90dda6985bf"
+  },
+  "SD": {
+    "path": "../quill_core_device_papers/pdfs/SchradeFatemi2023_Dissipationless-Nonlinearity-Quantum-Material-Josephson-Diodes_arXiv-2310.12198.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "locator": "Current asymmetry, local expansion, g3 and Kerr, Fig. 2.",
+    "pageCount": 16,
+    "sha256": "394eb5fe9e0c88ca0bd99f9188fba7c39b2cd4a54cdd484a7415ef3140fc693b"
+  },
+  "F": {
+    "path": "../quill_core_device_papers/pdfs/Frattini2018_Optimizing-Nonlinearity-Dissipation-SNAIL-JPA_arXiv-1806.06093.pdf",
+    "pages": [
+      3,
+      4,
+      5,
+      6,
+      10
+    ],
+    "locator": "Hamiltonian convention and perturbative Kerr, Stark shift and depletion, Appendix A.",
+    "pageCount": 17,
+    "sha256": "2304f99291290cb58b30f5f7487395ee00469f483ca1ae83829e1d0f5afb38d3"
+  },
+  "EW": {
+    "path": "../quill_core_device_papers/pdfs/EichlerWallraff2014_Controlling-Dynamic-Range-JPA_arXiv-1305.6583.pdf",
+    "pages": [
+      4,
+      5
+    ],
+    "locator": "Eq. (15), signal and idler gain, bandwidth and dynamic range.",
+    "pageCount": 10,
+    "sha256": "cffe90a09f8d8843a396a5fc9d86a311a1629281a160c4813427ab96a5eb2a86"
+  },
+  "KP": {
+    "path": "../opus_cryo_measurement/pdfs/Krinner2019_Engineering-cryogenic-setups-100-qubit-scale_EPJQT-6-2_arXiv-1806.07862.pdf",
+    "pages": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "locator": "Bose occupation, Eq. (3) stage recurrence, Fig. 2 and dissipated power.",
+    "pageCount": 31,
+    "sha256": "d0706dc8e4bf5fa35f74c1d3c385b45931bbd7d2412599f1af777898e84bce80"
+  },
+  "P": {
+    "path": "../opus_cryo_measurement/pdfs/Probst2015_Efficient-robust-analysis-complex-scattering-data-resonators_RSI-86-024706_arXiv-1410.3365.pdf",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "locator": "Notch model Eq. (1), algebraic circle Eqs. (3)-(11), phase Eq. (12), delay and noise.",
+    "pageCount": 7,
+    "sha256": "f2c86e98945f5bd8e4beafd4f5db5b1888814c35d9aa4c756f98ef4cfd97e371"
+  },
+  "ZO": {
+    "path": "../opus_cryo_measurement/pdfs/Zollitsch2019_Tuning-high-Q-resonators-magnetic-field-reorientation_AIPAdv_arXiv-1909.11020.pdf",
+    "pages": [
+      2,
+      3
+    ],
+    "locator": "Field alignment and tilt, Fig. 1.",
+    "pageCount": 10,
+    "sha256": "67df977cf4928c48e586ae8b43e7959f3992ba04cb1f10db6f8ae4ff1de2a8b8"
+  },
+  "JA": {
+    "path": "../quill_core_device_papers/pdfs/Janssen2024_Magnetic-Field-Dependence-JTWPA-Cryoperm-6T-Integration_arXiv-2402.19398.pdf",
+    "pages": [
+      5,
+      6
+    ],
+    "locator": "Remote amplifier and Cryoperm shielding limitations, Fig. 5.",
+    "pageCount": 19,
+    "sha256": "f62db61ac98c96d27a2d6cdc7b3858c4d24dd616324f7cbcc1eb05e53f482243"
+  },
+  "FA": {
+    "path": "../quill_core_device_papers/pdfs/Frasca2024_3WM-Quantum-Limited-NbN-KIPA-6Tesla-1Kelvin_arXiv-2312.00748.pdf",
+    "pages": [
+      1
+    ],
+    "locator": "Separate NbN kinetic amplifier demonstration at 6 T.",
+    "pageCount": 19,
+    "sha256": "65635e7a11b7b30b8b692469609e8bd6ee1ebf8d0ce111e7243b8700aa0fa385"
+  },
+  "M": {
+    "path": "../quill_core_device_papers/pdfs/Malnou2024_RSI_034703.pdf",
+    "pages": [
+      1
+    ],
+    "locator": "Calibrated-noise measurement reference.",
+    "pageCount": 20,
+    "sha256": "06fa9b58625ac3ca240b23d1ce8823b50f24c429c45f7335e407942b29a30229"
+  },
+  "ADS": {
+    "path": "20260911_Keysight.pdf",
+    "pages": [
+      3,
+      4,
+      8,
+      10
+    ],
+    "locator": "Keysight Quantum Intro, Likai Yang.  Artworks, QuantumPro, JJ2/JJ3/JJ4 symbols, ADS references, EM co-simulation.",
+    "pageCount": 16,
+    "sha256": "0d8c713eb1b1c7dc128ee71ac042bf2771952a70364994af27ce5caeb2bcd26f"
+  }
+}

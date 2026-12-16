@@ -1,0 +1,6 @@
+# The rehearsal needs nothing from this file.
+# Live mode needs PyVISA and a VISA library.  Pin the versions you
+# tested with your own instruments before the first approved run.
+pyvisa
+# Optional copy of every sweep, for run.py --qcodes
+# qcodes
